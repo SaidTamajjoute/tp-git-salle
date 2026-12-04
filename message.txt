@@ -1,1 +1,2 @@
 Votre reservation est cofirmee par SMS.
+Une notification est envoyee par e-mail ou SMS.
